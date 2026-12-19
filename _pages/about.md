@@ -12,6 +12,7 @@ redirect_from:
 I am **Ci Zhang**, a PhD student in Computer Science at the [University of Georgia](https://www.uga.edu/). My research focuses on World Models, World Action Models, Agents, and their applications on robots.
 
 ## News
+12/2026 &nbsp;&nbsp; Two papers are accepted to <em><strong>ICLR 2027</strong></em>.
 
 02/2026 &nbsp;&nbsp; One paper is accepted to <em><strong>CVPR 2026</strong></em>.  
 
