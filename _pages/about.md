@@ -42,7 +42,7 @@ I am **Ci Zhang**, a PhD student in Computer Science at the [University of Georg
         <em>International Conference on Learning Representations 2027, <strong>(ICLR 2027)</strong></em>
       </div>
       <div class="pub-item__links">
-        <a class="pub-btn pub-btn--paper" href="#" target="_blank" rel="noopener">
+        <a class="pub-btn pub-btn--paper" href="https://flashwam.github.io/" target="_blank" rel="noopener">
           <i class="fas fa-file-alt" aria-hidden="true"></i> Paper
         </a>
         <a class="pub-btn pub-btn--github" href="#" target="_blank" rel="noopener">
