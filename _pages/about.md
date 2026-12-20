@@ -28,6 +28,35 @@ I am **Ci Zhang**, a PhD student in Computer Science at the [University of Georg
 
   <div class="pub-item">
     <div class="pub-item__image">
+      <span class="pub-item__image-badge">ICLR'27</span>
+      <img src="/images/pubs/flashwam.png" alt="Flash-WAM paper figure">
+    </div>
+    <div class="pub-item__content">
+      <div class="pub-item__title">
+        Flash-WAM: Modality-Aware Distillation for World Action Models
+      </div>
+      <div class="pub-item__authors">
+        Arman Akbari, <strong><u>Ci Zhang</u></strong>, Arash Akbari, Lin Zhao, Yixiao Chen, Weiwei Chen, Xuan Zhang, Geng Yuan, Yanzhi Wang
+      </div>
+      <div class="pub-item__venue">
+        <em>International Conference on Learning Representations 2027, <strong>(ICLR 2027)</strong></em>
+      </div>
+      <div class="pub-item__links">
+        <a class="pub-btn pub-btn--paper" href="#" target="_blank" rel="noopener">
+          <i class="fas fa-file-alt" aria-hidden="true"></i> Paper
+        </a>
+        <a class="pub-btn pub-btn--github" href="#" target="_blank" rel="noopener">
+          <i class="fab fa-github" aria-hidden="true"></i> GitHub
+        </a>
+        <a class="pub-btn pub-btn--hf" href="#" target="_blank" rel="noopener">
+          🤗 Hugging Face
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-item__image">
       <span class="pub-item__image-badge">arXiv</span>
       <img src="/images/pubs/cirra.png" alt="CIRRA paper figure">
     </div>
