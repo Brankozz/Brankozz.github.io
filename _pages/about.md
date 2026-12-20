@@ -45,10 +45,10 @@ I am **Ci Zhang**, a PhD student in Computer Science at the [University of Georg
         <a class="pub-btn pub-btn--paper" href="https://flashwam.github.io/" target="_blank" rel="noopener">
           <i class="fas fa-file-alt" aria-hidden="true"></i> Paper
         </a>
-        <a class="pub-btn pub-btn--github" href="#" target="_blank" rel="noopener">
+        <a class="pub-btn pub-btn--github" href="https://github.com/NU-World-Model-Embodied-AI/Flash-WAM" target="_blank" rel="noopener">
           <i class="fab fa-github" aria-hidden="true"></i> GitHub
         </a>
-        <a class="pub-btn pub-btn--hf" href="#" target="_blank" rel="noopener">
+        <a class="pub-btn pub-btn--hf" href="https://huggingface.co/NU-World-Model-Embodied-AI/FlashWAM-RoboTwin" target="_blank" rel="noopener">
           🤗 Hugging Face
         </a>
       </div>
